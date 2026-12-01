@@ -7,7 +7,7 @@ int main() {
 
     std::string line;
     while (std::getline(std::cin, line)) {
-        int number = std::stoi(line);
+        int number = std::stoi(line) - 100;
         numbers[number] += 1;
     }
 
@@ -59,7 +59,7 @@ int main() {
         }
     }
 
-    int result = first * second * third;
+    int result = (first + 100) * (second + 100) * (third + 100);
     std::cout << result << '\n';
 
     return 0;
